@@ -1,0 +1,4 @@
+{"TimeCreated": "2026-07-30T08:40:00Z", "Computer": "WEB02.corp.local", "EventID": 4624, "Level": "Information", "Provider": "Microsoft-Windows-Security-Auditing", "Message": "An account was successfully logged on.", "TargetUserName": "analyst", "IpAddress": "10.0.0.50"}
+{"TimeCreated": "2026-07-30T08:41:00Z", "Computer": "WEB02.corp.local", "EventID": 4672, "Level": "Information", "Provider": "Microsoft-Windows-Security-Auditing", "Message": "Special privileges assigned to new logon.", "TargetUserName": "analyst"}
+{"TimeCreated": "2026-07-30T08:42:00Z", "Computer": "WEB02.corp.local", "EventID": 4648, "Level": "Warning", "Provider": "Microsoft-Windows-Security-Auditing", "Message": "A logon was attempted using explicit credentials.", "TargetUserName": "svc_sql", "IpAddress": "10.0.0.60"}
+not valid json at all

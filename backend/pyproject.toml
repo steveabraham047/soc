@@ -1,0 +1,10 @@
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "RUF"]
+ignore = [
+    # FastAPI's dependency injection relies on calling Depends()/Query() in
+    # argument defaults - that's the framework's intended pattern, not a bug.
+    "B008",
+]
